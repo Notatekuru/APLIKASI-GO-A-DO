@@ -58,6 +58,7 @@ Setelah tugas selesai, pemesan dapat memberikan rating 1–5 bintang. Nilai rata
 
 Daftar layanan dan alur di atas menjelaskan fitur yang diperkenalkan dalam proyek. Ketersediaan setiap fitur serta detail implementasinya mengikuti versi aplikasi yang dijalankan.
 
+jika ingin melakukan simulasi bisa melewati link yang diberikan ini "https://aplikasi-go-a-dokan.vercel.app/"
 ---
 
 **GO A'DO — saling bantu, urusan jadi lebih mudah.**
