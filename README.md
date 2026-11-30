@@ -1,42 +1,63 @@
-# ?????????????
-GO A'DO 🛵
+# GO A'DO 🛵
 
-Aplikasi layanan bantu-membantu antar-santri berbasis Python. Butuh sesuatu? Tinggal pilih layanannya, lalu sistem gacha memilihkan siapa yang membantu. Selesai dibantu, kasih bintang 5.
+**GO A'DO** adalah konsep aplikasi layanan bantu-membantu antar-santri berbasis Python. Pengguna memilih layanan, menuliskan kebutuhan, lalu sistem gacha memilih satu orang yang sedang tersedia untuk membantu. Setelah pesanan selesai, pemesan dapat memberikan rating.
 
-Sistem Inti
+## Fitur utama
 
-🎰 Gacha Pilih Orang
-Saat pesanan dibuat, sistem mengacak satu orang dari daftar yang sedang tersedia. Jadi tidak ada yang dipilih-pilih dan tidak ada yang kena itu-itu saja. Adil, seru, dan penuh drama menunggu hasil putaran.
+### 🎰 Gacha pemilihan petugas
+Ketika pesanan dibuat, sistem mengacak satu orang dari daftar yang tersedia. Mekanisme ini dirancang agar pembagian tugas terasa lebih merata dan tidak selalu membebani orang yang sama.
 
-⭐ Review Bintang 5
-Setelah tugas selesai, pemesan memberi rating 1 sampai 5 bintang. Rating rata-rata tiap orang tampil di profilnya, dan yang sering dapat bintang 5 layak mendapat gelar "Santri Teladan A'DO".
+### ⭐ Rating dan ulasan
+Setelah tugas selesai, pemesan dapat memberikan rating 1–5 bintang. Nilai rata-rata ditampilkan pada profil masing-masing orang. Kontributor dengan rating baik dapat memperoleh gelar **Santri Teladan A'DO**.
 
-Daftar Fitur Layanan
-🍚 Urusan Perut
-Fitur	Deskripsi
-Ambil Nasi	Minta tolong diambilkan jatah nasi saat antrean dapur panjang atau kamu sedang sibuk.
-Beli Idam	Titip beli lauk atau pelengkap makan (idam) di kantin atau warung.
-Nitip Makanan	Titip belikan makanan atau jajanan dari luar atau kantin.
-Minta Mie	Minta sebungkus mie instan atau mie yang sudah dimasak, untuk penyelamat tanggal tua.
-Minta Seduhan	Minta seduhan kopi, teh, atau minuman hangat yang diseduh khusus untukmu.
-Air Panas	Minta air panas untuk menyeduh mie, kopi, atau sekadar menghangatkan badan.
-🧺 Urusan Rumah Tangga Asrama
-Fitur	Deskripsi
-Angkat Cucian	Minta tolong mengangkat jemuran saat hujan datang atau kamu belum pulang.
-Tandzif	Layanan bersih-bersih kamar atau area asrama, cocok untuk piket yang berat sebelah.
-Minjem Baju	Pinjam baju (sarung, koko, seragam) untuk acara mendadak. Wajib dikembalikan dalam keadaan bersih.
-📦 Urusan Barang & Orang
-Fitur	Deskripsi
-Bawa Barang	Minta dibawakan barang dari satu tempat ke tempat lain, misalnya dari kamar ke masjid atau kelas.
-Nitip Barang BN	Titip barang ke Bagian Nitipan (BN) atau ambil titipan kiriman dari sana.
-Manggil Orang	Minta tolong dipanggilkan seseorang yang sulit dihubungi atau sedang di area lain.
-🤝 Fitur Khusus
-Fitur	Deskripsi
-Anti Cepu	Mode privasi untuk pesanan yang harus aman. Detail pesanan hanya terlihat oleh pemesan dan orang hasil gacha, tidak muncul di feed umum.
-Sami'na wa A'to'na	Mode "dengar dan taat": pesanan prioritas yang langsung dijalankan tanpa tawar-menawar atau alasan. Cocok untuk perintah dari senior atau pengurus. Pemesan wajib memberi bintang yang pantas sesudahnya. 😄
-Alur Singkat Penggunaan
-Pilih layanan, misalnya Ambil Nasi.
-Tulis detail pesanan dan catatan tambahan.
-Gacha berputar dan sistem memilih orang yang bertugas.
-Pesanan dijalankan dengan status yang terus diperbarui.
-Beri bintang 5 dan tugas selesai.
+## Katalog layanan
+
+### 🍚 Urusan perut
+
+| Layanan | Deskripsi |
+| --- | --- |
+| Ambil Nasi | Meminta bantuan mengambil jatah nasi, misalnya ketika antrean dapur panjang. |
+| Beli Idam | Menitip membeli lauk atau pelengkap makan (idam) di kantin atau warung. |
+| Nitip Makanan | Menitip membeli makanan atau jajanan dari luar maupun kantin. |
+| Minta Mie | Meminta sebungkus mie instan atau mie yang sudah dimasak. |
+| Minta Seduhan | Meminta kopi, teh, atau minuman hangat yang diseduh. |
+| Air Panas | Meminta air panas untuk menyeduh minuman atau makanan. |
+
+### 🧺 Urusan rumah tangga asrama
+
+| Layanan | Deskripsi |
+| --- | --- |
+| Angkat Cucian | Meminta bantuan mengangkat jemuran ketika hujan atau saat belum bisa pulang. |
+| Tandzif | Meminta bantuan membersihkan kamar atau area asrama. |
+| Minjem Baju | Meminjam pakaian seperti sarung, koko, atau seragam; barang harus dikembalikan dalam keadaan bersih. |
+
+### 📦 Urusan barang dan orang
+
+| Layanan | Deskripsi |
+| --- | --- |
+| Bawa Barang | Meminta bantuan membawa barang dari satu tempat ke tempat lain, misalnya dari kamar ke masjid atau kelas. |
+| Nitip Barang BN | Menitipkan barang ke Bagian Nitipan (BN) atau mengambil kiriman dari sana. |
+| Manggil Orang | Meminta bantuan memanggil seseorang yang sulit dihubungi atau berada di area lain. |
+
+### 🤝 Layanan khusus
+
+| Layanan | Deskripsi |
+| --- | --- |
+| Anti Cepu | Mode privasi untuk pesanan tertentu. Berdasarkan rancangan fitur, detail pesanan hanya ditampilkan kepada pemesan dan petugas hasil gacha, bukan pada feed umum. |
+| Sami'na wa A'to'na | Mode pesanan prioritas yang ditujukan untuk segera dijalankan. Pemesan tetap memberikan rating setelah tugas selesai. |
+
+## Alur penggunaan
+
+1. Pilih layanan yang dibutuhkan, misalnya **Ambil Nasi**.
+2. Isi detail pesanan dan catatan tambahan.
+3. Sistem gacha memilih petugas dari daftar orang yang tersedia.
+4. Petugas menjalankan tugas dan status pesanan diperbarui.
+5. Setelah selesai, pemesan memberikan rating dan pesanan ditutup.
+
+## Catatan
+
+Daftar layanan dan alur di atas menjelaskan fitur yang diperkenalkan dalam proyek. Ketersediaan setiap fitur serta detail implementasinya mengikuti versi aplikasi yang dijalankan.
+
+---
+
+**GO A'DO — saling bantu, urusan jadi lebih mudah.**
